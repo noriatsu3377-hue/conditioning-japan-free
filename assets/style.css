@@ -789,3 +789,43 @@ details.more .course-list{display:block;gap:0}
 .pain-list li{border-left:2px solid var(--gold);padding:.4em 0 .4em 1em;color:#fff}
 .is-light .pain-list li{color:var(--ink,#111);font-weight:500}
 #why .message-lead{margin-top:var(--sp-4)}
+/* 2026-12-10 FVでCJ・無料登録・特典をはっきり／読みやすさ */
+.hero-yomi{margin:.2em 0 .6em;font-size:.9rem;color:#fff;opacity:.9;letter-spacing:.04em}
+.hero-includes{font-size:1.05rem!important;color:#fff!important;opacity:1!important;font-weight:500}
+.gift-tag{display:inline-block;margin-right:.5em;padding:.1em .6em;background:#b8975a;color:#111;font-weight:700;border-radius:4px;font-size:.85em}
+.hero-price,.mid-cta .sub,.final-cta .sub{opacity:1!important;font-size:.9rem}
+.section p{font-size:max(1rem,1em)}
+/* 2026-12-10 特典カード・FAQ */
+.hero-gift{font-size:1.1rem;color:#fff;font-weight:700;margin:.8em 0}
+.hero-text{color:#fff;opacity:1}
+.gift-cards{list-style:none;padding:0;margin:1.5em 0;display:grid;gap:1.2em}
+@media(min-width:768px){.gift-cards{grid-template-columns:1fr 1fr}}
+.gift-card{border:1px solid rgba(184,151,90,.5);border-radius:8px;overflow:hidden;background:rgba(255,255,255,.03)}
+.gift-cover{display:flex;flex-direction:column;justify-content:center;gap:.6em;min-height:150px;padding:1.2em;background:linear-gradient(135deg,#1a1712,#3a2f1c);border-bottom:2px solid #b8975a}
+.gift-cover-tag{font-size:.8rem;color:#d4b06a;letter-spacing:.06em}
+.gift-cover-title{font-family:"Noto Serif JP",serif;font-size:1.15rem;line-height:1.5;color:#fff;font-weight:700}
+.gift-body{padding:1em 1.2em 1.2em}
+.gift-body .h3{display:none}
+.gift-body p{margin:.5em 0;font-size:.95rem;line-height:1.8}
+.gift-label{display:block;font-size:.8rem;color:#d4b06a;font-weight:700}
+.faq details{border-bottom:1px solid rgba(255,255,255,.2);padding:1em 0}
+.faq summary{cursor:pointer;font-weight:700;line-height:1.6}
+.faq details p{margin:.6em 0 0}
+#founder figure{margin:0}
+#after .h3{margin-top:1.2em}
+/* 本文やCTAをアニメーションで遅らせない */
+.fade-up,.fade-up.is-in{opacity:1!important;transform:none!important;transition:none!important}
+.hero-pro h1{font-size:clamp(1.55rem,7vw,3rem)}
+#founder .founder-row{display:flex;flex-direction:column;gap:1em}
+#founder figure img{width:100%;max-width:420px;height:auto;border-radius:6px}
+#founder .message-lead{color:#111!important;font-size:1.4rem;font-weight:700;opacity:1!important}
+#founder .founder-msg p{color:#222}
+@media(min-width:768px){#founder .founder-row{flex-direction:row;align-items:center}#founder figure{flex:0 0 280px}}
+.founder-facts{list-style:none;padding:0;margin:0;color:#222;line-height:1.9}body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
+/* 2026-12-10 v3：特典カードを白背景に／講師紹介 */
+.is-light .gift-card{background:#fff;border-color:#d8c9a8}
+.is-light .gift-body p{color:#222}
+.is-light .gift-label{color:#8a6c30}
+#founder .message-lead{color:#fff!important}
+#founder .founder-msg p,#founder .founder-facts{color:#eee}
+.founder-facts.small{font-size:.9rem;margin-top:1em;opacity:.95}
