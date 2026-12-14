@@ -9,6 +9,11 @@
       size();
       if ("ResizeObserver" in window) new ResizeObserver(size).observe(bar);
       else window.addEventListener("resize", size);
+      // ファーストビュー（ヒーロー内のCTA）が見えている間は固定CTAを隠す
+      var hero = document.querySelector(".hero");
+      if (hero && "IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) { bar.classList.toggle("is-hidden", es[0].isIntersecting); }).observe(hero);
+      }
     }
     // クリック計測（GA4設定時のみ）。外部への遷移クリックであり、登録完了ではない。
     document.addEventListener("click", function (e) {

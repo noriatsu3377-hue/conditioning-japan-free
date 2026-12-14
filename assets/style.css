@@ -829,3 +829,18 @@ details.more .course-list{display:block;gap:0}
 #founder .message-lead{color:#fff!important}
 #founder .founder-msg p,#founder .founder-facts{color:#eee}
 .founder-facts.small{font-size:.9rem;margin-top:1em;opacity:.95}
+/* 2026-12-13 固定CTAはFV通過後に表示／FVの実績チップ */
+.sticky-cta.is-hidden{visibility:hidden;transform:translateY(110%)}
+.hero-pro .hero-includes{margin-top:1.2em}
+.hero-pro .chips{margin:.5em 0 0}
+.hero-pro .chips li{color:#fff;border-color:rgba(183,154,91,.8);font-size:.8rem;line-height:1.6}
+/* 2026-12-14 資料の抜粋・受講生の声 */
+.excerpt-figure{margin:var(--sp-3) auto;max-width:560px}
+.excerpt-figure img{width:100%;height:auto;border:1px solid #d8d8d8;box-shadow:0 10px 28px rgba(0,0,0,.12);background:#fff}
+.excerpt-figure figcaption{text-align:center}
+#excerpt .checklist{margin-top:var(--sp-2)}
+.voice-list{list-style:none;padding:0;margin:var(--sp-3) 0;display:grid;gap:14px}
+@media(min-width:768px){.voice-list{grid-template-columns:1fr 1fr}}
+.voice-list li{border:1px solid var(--line);border-top:3px solid var(--gold);background:#fff;padding:1em 1.1em}
+.voice-list p{margin:0 0 .6em;line-height:1.85;color:#222}
+.voice-name{display:block;font-size:.8rem;color:#8a6c30;letter-spacing:.04em}
